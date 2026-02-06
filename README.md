@@ -17,7 +17,7 @@ This is a simple Python GUI project that performs Caesar Cipher encryption and d
 2. Download or clone this repository.
 3. Run the file:
 
-   python caesar_gui.py
+   python 05.py
 
 ## Project Purpose
 This is a beginner-friendly cryptography project created to understand the Caesar Cipher and basic GUI development in Python.
